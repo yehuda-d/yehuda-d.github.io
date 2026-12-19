@@ -25,7 +25,7 @@ python -m http.server 8000
 
 ## מה לעדכן
 
-- **כתובת האתר:** אחרי העלייה לאוויר, מחליפים כל `SITE_URL` ב-`index.html` בכתובת האמיתית (בלי `https://` ובלי `/` בסוף).
+- **כתובת האתר:** כרגע `https://yehuda-d.github.io/`. אם תחבר דומיין משלך, מחליפים אותה ב-`index.html` (canonical, og:url, og:image ו-JSON-LD).
 - **תיק עבודות:** בכל כרטיס פרויקט ב-`index.html` מחליפים את `<div class="thumb ...">` בתמונה:
   `<img class="thumb" src="images/project-1.webp" alt="תיאור" loading="lazy" width="800" height="500">`
   ומעדכנים את הכותרת, התיאור וה-`href` של הקישור.
