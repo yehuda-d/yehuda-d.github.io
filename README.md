@@ -26,9 +26,9 @@ python -m http.server 8000
 ## מה לעדכן
 
 - **כתובת האתר:** כרגע `https://yehuda-d.github.io/`. אם תחבר דומיין משלך, מחליפים אותה ב-`index.html` (canonical, og:url, og:image ו-JSON-LD).
-- **תיק עבודות:** בכל כרטיס פרויקט ב-`index.html` מחליפים את `<div class="thumb ...">` בתמונה:
-  `<img class="thumb" src="images/project-1.webp" alt="תיאור" loading="lazy" width="800" height="500">`
-  ומעדכנים את הכותרת, התיאור וה-`href` של הקישור.
+- **תיק עבודות:** בכל כרטיס פרויקט ב-`index.html` מחליפים את `<div class="photo-img placeholder">` בתמונה:
+  `<img class="photo-img" src="images/project-1.webp" alt="תיאור" loading="lazy" width="800" height="600">`
+  ומעדכנים את שם הפרויקט, התיאור וה-`href` של הקישור.
 - **טופס יצירת קשר:** כברירת מחדל הטופס פותח וואטסאפ עם השם והטלפון של הפונה.
   כדי לקבל את הפניות למייל במקום זה, נרשמים ב-[Formspree](https://formspree.io) (חינם עד 50 פניות בחודש)
   ומדביקים את כתובת הטופס ב-`FORM_ENDPOINT` שבראש `script.js`.

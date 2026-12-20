@@ -16,10 +16,22 @@
     a.href = waLink(a.getAttribute('data-wa'));
   });
 
-  // ===== Header shadow on scroll =====
+  // ===== Today's date in the masthead =====
+  var today = document.querySelector('[data-today]');
+  if (today) {
+    try {
+      today.textContent = new Date().toLocaleDateString('he-IL', {
+        weekday: 'long', day: 'numeric', month: 'long', year: 'numeric'
+      });
+    } catch (e) { /* keep the fallback text */ }
+  }
+
+  // ===== Show the name in the sticky strip once the masthead scrolls away =====
   var header = document.querySelector('.site-header');
+  var mastTitle = document.querySelector('.mast-title');
   var onScroll = function () {
-    header.classList.toggle('scrolled', window.scrollY > 8);
+    var limit = mastTitle ? mastTitle.offsetTop + mastTitle.offsetHeight - header.offsetHeight : 8;
+    header.classList.toggle('scrolled', window.scrollY > limit);
   };
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
