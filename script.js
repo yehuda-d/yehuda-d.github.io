@@ -16,25 +16,108 @@
     a.href = waLink(a.getAttribute('data-wa'));
   });
 
-  // ===== Today's date in the masthead =====
-  var today = document.querySelector('[data-today]');
-  if (today) {
-    try {
-      today.textContent = new Date().toLocaleDateString('he-IL', {
-        weekday: 'long', day: 'numeric', month: 'long', year: 'numeric'
-      });
-    } catch (e) { /* keep the fallback text */ }
+  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // ===== Hero: the site that builds itself =====
+  var builder = document.getElementById('builder');
+  var builderWrap = builder && builder.parentElement;
+  var STEPS = [
+    ['is-s1', 500],   // address types itself, nav wireframe
+    ['is-s2', 1100],  // hero wireframe
+    ['is-s3', 1700],  // cards wireframe
+    ['is-s4', 2700],  // paint
+    ['is-s5', 4100],  // cursor moves to the button
+    ['is-s6', 5200],  // click
+    ['is-s7', 5600]   // new lead!
+  ];
+  var LOOP_MS = 9500;
+  var timers = [];
+
+  function setStep(cls) {
+    builder.classList.add(cls);
+    if (builderWrap) builderWrap.classList.add(cls);
+  }
+  function clearSteps() {
+    STEPS.forEach(function (s) {
+      builder.classList.remove(s[0]);
+      if (builderWrap) builderWrap.classList.remove(s[0]);
+    });
+  }
+  function runBuild() {
+    timers.forEach(clearTimeout);
+    timers = [];
+    STEPS.forEach(function (s) {
+      timers.push(setTimeout(function () { setStep(s[0]); }, s[1]));
+    });
+    timers.push(setTimeout(function () {
+      builder.classList.add('is-fading');
+      timers.push(setTimeout(function () {
+        builder.classList.add('no-anim');
+        if (builderWrap) builderWrap.classList.add('no-anim');
+        clearSteps();
+        void builder.offsetWidth; // apply the reset without transitions
+        builder.classList.remove('no-anim');
+        if (builderWrap) builderWrap.classList.remove('no-anim');
+        builder.classList.remove('is-fading');
+        runBuild();
+      }, 400));
+    }, LOOP_MS));
+  }
+  if (builder) {
+    if (reduceMotion) STEPS.forEach(function (s) { setStep(s[0]); });
+    else runBuild();
   }
 
-  // ===== Show the name in the sticky strip once the masthead scrolls away =====
+  // ===== Header shadow + process line on scroll =====
   var header = document.querySelector('.site-header');
-  var mastTitle = document.querySelector('.mast-title');
-  var onScroll = function () {
-    var limit = mastTitle ? mastTitle.offsetTop + mastTitle.offsetHeight - header.offsetHeight : 8;
-    header.classList.toggle('scrolled', window.scrollY > limit);
-  };
+  var steps = document.getElementById('steps');
+  var stepItems = steps ? steps.querySelectorAll('.step') : [];
+
+  function updateSteps() {
+    if (!steps) return;
+    var rect = steps.getBoundingClientRect();
+    var p = (window.innerHeight * 0.65 - rect.top) / rect.height;
+    p = Math.max(0, Math.min(1, p));
+    if (reduceMotion) p = rect.top < window.innerHeight ? 1 : 0;
+    steps.style.setProperty('--p', p.toFixed(3));
+    stepItems.forEach(function (li, i) {
+      var at = stepItems.length > 1 ? i / (stepItems.length - 1) : 0;
+      li.classList.toggle('done', p > 0.02 && p >= at - 0.02);
+    });
+  }
+
+  var ticking = false;
+  function onScroll() {
+    if (ticking) return;
+    ticking = true;
+    requestAnimationFrame(function () {
+      header.classList.toggle('scrolled', window.scrollY > 8);
+      updateSteps();
+      ticking = false;
+    });
+  }
   window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
   onScroll();
+
+  // ===== Launch offer: open spots =====
+  var slots = document.querySelector('.slots');
+  if (slots) {
+    var total = parseInt(slots.getAttribute('data-total'), 10) || 5;
+    var taken = Math.max(0, Math.min(total, parseInt(slots.getAttribute('data-taken'), 10) || 0));
+    var list = slots.querySelector('.slots-list');
+    for (var i = 0; i < total; i++) {
+      var li = document.createElement('li');
+      if (i < taken) { li.className = 'taken'; li.textContent = '✓'; }
+      else li.textContent = i + 1;
+      list.appendChild(li);
+    }
+    var left = total - taken;
+    slots.querySelector('.slots-status').textContent =
+      left === 0 ? 'כל המקומות נתפסו' :
+      taken === 0 ? 'כל ' + total + ' המקומות עדיין פנויים' :
+      'נשארו ' + left + ' מתוך ' + total + ' מקומות';
+  }
 
   // ===== Scroll reveal animations =====
   var items = document.querySelectorAll('.reveal');

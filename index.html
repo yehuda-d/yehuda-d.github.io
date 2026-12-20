@@ -9,7 +9,7 @@
   <title>יהודה דייויס | בניית אתרים ודפי נחיתה לעסקים קטנים ועצמאים</title>
   <meta name="description" content="בניית דפי נחיתה ואתרי תדמית מהירים, מעוצבים ומותאמים לנייד לעסקים קטנים ועצמאים. עיצוב אישי, מחיר הוגן וזמינות מלאה. מבצע השקה: 20% הנחה ל-5 הלקוחות הראשונים.">
   <meta name="author" content="יהודה דייויס">
-  <meta name="theme-color" content="#F4F0E6">
+  <meta name="theme-color" content="#3D5AFE">
   <link rel="canonical" href="https://yehuda-d.github.io/">
 
   <!-- Open Graph / Social -->
@@ -29,7 +29,7 @@
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Frank+Ruhl+Libre:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="styles.css">
 
@@ -52,11 +52,20 @@
     <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></symbol>
   </svg>
 
-  <!-- Sticky strip -->
+  <!-- Header -->
   <header class="site-header" id="top">
-    <div class="container strip">
-      <span class="strip-issue">גיליון מס' 1 · מהדורת השקה</span>
-      <a href="#top" class="strip-name" aria-label="יהודה דייויס – לראש העמוד">יהודה דייויס</a>
+    <div class="container header-inner">
+      <a href="#top" class="logo" aria-label="יהודה דייויס – לראש העמוד">
+        <span class="logo-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>יהודה דייויס</span>
+      </a>
+      <nav class="main-nav" aria-label="ניווט ראשי">
+        <a href="#services">שירותים</a>
+        <a href="#why">למה אני</a>
+        <a href="#portfolio">עבודות</a>
+        <a href="#process">איך זה עובד</a>
+        <a href="#contact">צור קשר</a>
+      </nav>
       <a class="btn btn-wa btn-sm" data-wa="היי יהודה, הגעתי מהאתר שלך ואשמח לשמוע פרטים על בניית אתר" href="https://wa.me/972506731792" target="_blank" rel="noopener">
         <svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>
         <span>וואטסאפ</span>
@@ -64,96 +73,98 @@
     </div>
   </header>
 
-  <!-- Masthead -->
-  <div class="masthead">
-    <div class="container">
-      <p class="mast-date" data-today>מהדורת השקה</p>
-      <p class="mast-title">יהודה דייויס</p>
-      <p class="mast-tag">בניית אתרים ודפי נחיתה לעסקים קטנים ועצמאים</p>
-      <nav class="mast-nav" aria-label="ניווט ראשי">
-        <a href="#services">מדורים</a>
-        <a href="#why">ראיון</a>
-        <a href="#portfolio">גלריה</a>
-        <a href="#process">המדריך</a>
-        <a href="#offer">מודעות</a>
-        <a href="#contact">מכתבים למערכת</a>
-      </nav>
-    </div>
-  </div>
-
   <main>
-    <!-- 1. Hero: the front-page story -->
-    <section class="front">
-      <div class="container front-inner">
-        <article class="story">
-          <p class="rubric reveal">הכותרת הראשית</p>
-          <h1 class="reveal" style="--d:1">העסק שלך ראוי לאתר שמביא <span class="circled">לקוחות<svg viewBox="0 0 220 70" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M14 26C30 8 92 3 150 6c40 2 66 12 64 30-2 20-60 30-112 29C50 64 6 54 8 36 9 26 30 14 64 10"/></svg></span></h1>
-          <p class="byline reveal" style="--d:2">מאת <strong>יהודה דייויס</strong> · זמן קריאה: פחות מדקה</p>
-          <p class="lede reveal" style="--d:2">
-            אני בונה דפי נחיתה ואתרי תדמית מהירים, מעוצבים ומותאמים לנייד, לעסקים קטנים ולעצמאים.
-            אתרים שלא רק נראים טוב, אלא גורמים לאנשים להרים טלפון. אתה מתעסק בעסק, אני דואג לאתר.
+    <!-- 1. Hero -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow reveal"><span class="dot" aria-hidden="true"></span>פנוי לפרויקטים חדשים</p>
+          <h1 class="reveal" style="--d:1">העסק שלך ראוי <span class="mark">לאתר שמביא לקוחות</span></h1>
+          <p class="lead reveal" style="--d:2">
+            אני יהודה. אני בונה דפי נחיתה ואתרי תדמית מהירים, מעוצבים ומותאמים לנייד,
+            לעסקים קטנים ולעצמאים. מהשיחה הראשונה ועד שהאתר באוויר, בלי כאב ראש.
           </p>
-          <div class="actions reveal" style="--d:3">
+          <div class="hero-actions reveal" style="--d:3">
             <a class="btn btn-wa btn-lg" data-wa="היי יהודה, אשמח לשמוע איך אתה יכול לבנות אתר לעסק שלי" href="https://wa.me/972506731792" target="_blank" rel="noopener">
               <svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>
               <span>בוא נדבר בוואטסאפ</span>
             </a>
-            <a class="btn btn-line btn-lg" href="#portfolio">לגלריית העבודות</a>
+            <a class="btn btn-ghost btn-lg" href="#portfolio">לראות עבודות</a>
           </div>
-        </article>
+        </div>
 
-        <figure class="photo photo-hero reveal" style="--d:2">
-          <div class="photo-img" aria-hidden="true">
-            <div class="mini-browser">
-              <div class="mb-bar"><i></i><i></i><i></i></div>
-              <div class="mb-body">
-                <span class="mb-line w80"></span>
-                <span class="mb-line w55"></span>
-                <span class="mb-pic"></span>
-                <span class="mb-line w70 thin"></span>
-                <span class="mb-line w60 thin"></span>
-              </div>
+        <!-- The self-building site -->
+        <div class="builder-wrap reveal" style="--d:2">
+          <div class="builder" id="builder" aria-label="המחשה: אתר נבנה שלב אחרי שלב" role="img">
+            <div class="b-bar">
+              <i></i><i></i><i></i>
+              <span class="b-url"><span class="b-url-text">העסק-שלך.co.il</span></span>
             </div>
-            <div class="mini-phone"><span></span><span></span><span class="pic"></span></div>
+            <div class="b-screen">
+              <!-- wireframe layer -->
+              <div class="layer wire" aria-hidden="true">
+                <span class="s s-nav"></span>
+                <span class="s s-hero"></span>
+                <span class="s s-h1"></span>
+                <span class="s s-h2"></span>
+                <span class="s s-btn"></span>
+                <span class="s s-c1"></span>
+                <span class="s s-c2"></span>
+                <span class="s s-c3"></span>
+              </div>
+              <!-- painted layer -->
+              <div class="layer paint" aria-hidden="true">
+                <span class="s s-nav"><i class="logo-dot"></i><i></i><i></i><i></i></span>
+                <span class="s s-hero"></span>
+                <span class="s s-h1"></span>
+                <span class="s s-h2"></span>
+                <span class="s s-btn">צור קשר</span>
+                <span class="s s-c1"><i></i></span>
+                <span class="s s-c2"><i></i></span>
+                <span class="s s-c3"><i></i></span>
+              </div>
+              <svg class="cursor" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2l15 10-6.5 1.2L16 21l-3 1.3-3.4-7.8L4 19Z"/></svg>
+            </div>
+            <div class="toast" aria-hidden="true">
+              <span class="toast-icon"><svg><use href="#i-wa"/></svg></span>
+              <span><strong>פנייה חדשה מהאתר!</strong><small>מישהו השאיר פרטים לפני רגע</small></span>
+            </div>
           </div>
-          <figcaption>בתמונה: האתר החדש של העסק שלך, רגע לפני שעלה לאוויר. <span>(המחשה)</span></figcaption>
-        </figure>
-      </div>
-
-      <div class="container">
-        <a class="flash reveal" href="#offer">
-          <span class="flash-label">מבזק</span>
-          <span class="flash-text">20% הנחה ל-5 הלקוחות הראשונים. הפרטים בעמ' 6 ←</span>
-        </a>
+          <ol class="b-steps" aria-hidden="true">
+            <li class="st st-1"><span>1</span>עיצוב</li>
+            <li class="st st-2"><span>2</span>בנייה</li>
+            <li class="st st-3"><span>3</span>באוויר</li>
+          </ol>
+        </div>
       </div>
     </section>
 
     <!-- 2. Services -->
     <section class="section" id="services">
       <div class="container">
-        <header class="sec-head reveal">
-          <p class="sec-meta"><span class="sec-page">עמ' 2</span><span class="sec-rubric">מדורים</span></p>
+        <header class="section-head reveal">
+          <p class="eyebrow">שירותים</p>
           <h2>מה אני בונה בשבילך</h2>
-          <p class="sec-sub">כל מה שעסק קטן צריך כדי להיראות מקצועי ברשת ולקבל יותר פניות.</p>
+          <p class="section-sub">כל מה שעסק קטן צריך כדי להיראות מקצועי ברשת ולקבל יותר פניות.</p>
         </header>
-        <div class="columns">
-          <article class="col reveal" style="--d:0">
-            <svg class="col-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="7" rx="1"/><rect x="3" y="14" width="9" height="7" rx="1"/><rect x="16" y="14" width="5" height="7" rx="1"/></svg>
+        <div class="grid grid-4">
+          <article class="card reveal" style="--d:0">
+            <div class="card-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="7" rx="1.5"/><rect x="3" y="14" width="9" height="7" rx="1.5"/><rect x="16" y="14" width="5" height="7" rx="1.5"/></svg></div>
             <h3>דפי נחיתה</h3>
             <p>דף ממוקד אחד שהופך מבקרים לפניות. מושלם לקמפיינים, למבצעים ולהשקת שירות חדש.</p>
           </article>
-          <article class="col reveal" style="--d:1">
-            <svg class="col-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="1.5"/><path d="M8 21h8M12 17v4"/></svg>
+          <article class="card reveal" style="--d:1">
+            <div class="card-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
             <h3>אתרי תדמית</h3>
             <p>אתר מקצועי שמציג את העסק, את השירותים ואת הסיפור שלך, ובונה אמון מהרגע הראשון.</p>
           </article>
-          <article class="col reveal" style="--d:2">
-            <svg class="col-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M11 18h2"/></svg>
+          <article class="card reveal" style="--d:2">
+            <div class="card-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2.5"/><path d="M11 18h2"/></svg></div>
             <h3>התאמה מלאה לנייד</h3>
             <p>רוב הלקוחות שלך גולשים מהטלפון. האתר ייראה ויעבוד מצוין בכל מסך ובכל מכשיר.</p>
           </article>
-          <article class="col reveal" style="--d:3">
-            <svg class="col-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <article class="card reveal" style="--d:3">
+            <div class="card-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></div>
             <h3>SEO בסיסי</h3>
             <p>מבנה נכון, כותרות ותיאורים שעוזרים לגוגל להבין את העסק שלך ולהציג אותו בחיפושים.</p>
           </article>
@@ -161,164 +172,195 @@
       </div>
     </section>
 
-    <!-- 3. Why me: interview -->
-    <section class="section" id="why">
+    <!-- 3. Why me -->
+    <section class="section section-tint" id="why">
       <div class="container">
-        <header class="sec-head reveal">
-          <p class="sec-meta"><span class="sec-page">עמ' 3</span><span class="sec-rubric">ראיון</span></p>
-          <h2>למה לעבוד איתי? ארבע שאלות, ארבע תשובות</h2>
+        <header class="section-head reveal">
+          <p class="eyebrow">למה אני</p>
+          <h2>עובדים איתי ישירות, בלי מתווכים</h2>
+          <p class="section-sub">אין סוכנות ואין מנהלי פרויקטים. מדברים ישר עם מי שבונה לך את האתר.</p>
         </header>
-        <div class="interview">
-          <blockquote class="pullquote reveal">
-            <p>אין סוכנות ואין מנהלי פרויקטים. מי שעונה לך בוואטסאפ הוא מי שבונה לך את האתר.</p>
-            <cite>יהודה דייויס, בשיחה עם המערכת</cite>
-          </blockquote>
-          <div class="qa-list">
-            <div class="qa reveal" style="--d:0">
-              <p class="qa-topic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8Z"/></svg>מהירות</p>
-              <p class="q"><b>ש:</b> כמה זמן לוקח עד שהאתר באוויר?</p>
-              <p class="a"><b>ת:</b> ימים, לא חודשים. והאתר גם נטען מהר, כי כל שנייה של המתנה מבריחה לקוחות.</p>
+        <div class="bento">
+          <div class="feature feature-wide reveal" style="--d:0">
+            <div class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8Z"/></svg></div>
+            <div class="feature-body">
+              <h3>מהירות</h3>
+              <p>אתר מוכן תוך ימים, לא חודשים. והוא גם נטען מהר, כי כל שנייה של המתנה מבריחה לקוחות.</p>
             </div>
-            <div class="qa reveal" style="--d:1">
-              <p class="qa-topic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>עיצוב אישי</p>
-              <p class="q"><b>ש:</b> זה לא סתם עוד תבנית?</p>
-              <p class="a"><b>ת:</b> לא. כל אתר מעוצב מאפס, לפי האופי של העסק והקהל שאתה רוצה להביא.</p>
+            <div class="speed" aria-hidden="true">
+              <div class="speed-row"><span>אתר קל ומהיר</span><b class="bar bar-fast"></b></div>
+              <div class="speed-row"><span>אתר כבד</span><b class="bar bar-slow"></b></div>
             </div>
-            <div class="qa reveal" style="--d:2">
-              <p class="qa-topic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2H2v10l9.3 9.3a2.4 2.4 0 0 0 3.4 0l6.6-6.6a2.4 2.4 0 0 0 0-3.4Z"/><circle cx="7" cy="7" r="1.5"/></svg>מחיר הוגן</p>
-              <p class="q"><b>ש:</b> ומה עם המחיר?</p>
-              <p class="a"><b>ת:</b> מחיר ברור וסגור מראש. בלי הפתעות ובלי עלויות נסתרות בדרך.</p>
-            </div>
-            <div class="qa reveal" style="--d:3">
-              <p class="qa-topic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>זמינות</p>
-              <p class="q"><b>ש:</b> ומה קורה אחרי שהאתר עולה?</p>
-              <p class="a"><b>ת:</b> אני נשאר זמין בוואטסאפ לכל שאלה. לא נעלם אחרי התשלום.</p>
+          </div>
+          <div class="feature reveal" style="--d:1">
+            <div class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/></svg></div>
+            <h3>עיצוב אישי</h3>
+            <p>בלי תבניות גנריות. עיצוב שמתאים לאופי של העסק שלך ולקהל שאתה רוצה להביא.</p>
+          </div>
+          <div class="feature reveal" style="--d:2">
+            <div class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2H2v10l9.3 9.3a2.4 2.4 0 0 0 3.4 0l6.6-6.6a2.4 2.4 0 0 0 0-3.4Z"/><circle cx="7" cy="7" r="1.5"/></svg></div>
+            <h3>מחיר הוגן</h3>
+            <p>מחיר ברור וסגור מראש, בלי הפתעות ובלי עלויות נסתרות בדרך.</p>
+          </div>
+          <div class="feature feature-dark reveal" style="--d:3">
+            <div class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg></div>
+            <h3>זמינות</h3>
+            <p>זמין בוואטסאפ לכל שאלה, גם אחרי שהאתר עלה לאוויר. לא נעלם לך אחרי התשלום.</p>
+            <div class="chat" aria-hidden="true">
+              <span class="bubble in">יש לי שאלה קטנה על האתר</span>
+              <span class="bubble out">בטח, אני כאן 🙂</span>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 4. Portfolio: gallery -->
+    <!-- 4. Portfolio -->
     <section class="section" id="portfolio">
       <div class="container">
-        <header class="sec-head reveal">
-          <p class="sec-meta"><span class="sec-page">עמ' 4</span><span class="sec-rubric">גלריה</span></p>
+        <header class="section-head reveal">
+          <p class="eyebrow">תיק עבודות</p>
           <h2>פרויקטים נבחרים</h2>
-          <p class="sec-sub">כל אתר נבנה מאפס סביב העסק והלקוחות שלו.</p>
+          <p class="section-sub">כל אתר נבנה מאפס סביב העסק והלקוחות שלו.</p>
         </header>
-        <div class="gallery">
-          <!-- To use a real screenshot, replace the .photo-img div with:
-               <img class="photo-img" src="images/project-1.webp" alt="..." loading="lazy" width="800" height="600"> -->
-          <a class="photo project reveal" style="--d:0" href="#" aria-label="פרויקט 1 – בקרוב">
-            <div class="photo-img placeholder" aria-hidden="true"><span>צילום בקרוב</span></div>
-            <p class="caption"><strong>שם הפרויקט</strong> · דף נחיתה. תיאור קצר של העסק ושל מה שנבנה עבורו. <span class="more">לצפייה באתר ←</span></p>
+        <div class="grid grid-3">
+          <!-- To use a real screenshot, replace the .thumb div with:
+               <img class="thumb" src="images/project-1.webp" alt="..." loading="lazy" width="800" height="500"> -->
+          <a class="project reveal" style="--d:0" href="#" aria-label="פרויקט 1 – בקרוב">
+            <div class="thumb" aria-hidden="true"><span class="thumb-label">צילום מסך בקרוב</span></div>
+            <div class="project-body">
+              <span class="tag">דף נחיתה</span>
+              <h3>שם הפרויקט</h3>
+              <p>תיאור קצר של העסק ושל מה שנבנה עבורו.</p>
+              <span class="project-link">לצפייה באתר <span aria-hidden="true">←</span></span>
+            </div>
           </a>
-          <a class="photo project reveal" style="--d:1" href="#" aria-label="פרויקט 2 – בקרוב">
-            <div class="photo-img placeholder" aria-hidden="true"><span>צילום בקרוב</span></div>
-            <p class="caption"><strong>שם הפרויקט</strong> · אתר תדמית. תיאור קצר של העסק ושל מה שנבנה עבורו. <span class="more">לצפייה באתר ←</span></p>
+          <a class="project reveal" style="--d:1" href="#" aria-label="פרויקט 2 – בקרוב">
+            <div class="thumb" aria-hidden="true"><span class="thumb-label">צילום מסך בקרוב</span></div>
+            <div class="project-body">
+              <span class="tag">אתר תדמית</span>
+              <h3>שם הפרויקט</h3>
+              <p>תיאור קצר של העסק ושל מה שנבנה עבורו.</p>
+              <span class="project-link">לצפייה באתר <span aria-hidden="true">←</span></span>
+            </div>
           </a>
-          <a class="photo project reveal" style="--d:2" href="#" aria-label="פרויקט 3 – בקרוב">
-            <div class="photo-img placeholder" aria-hidden="true"><span>צילום בקרוב</span></div>
-            <p class="caption"><strong>שם הפרויקט</strong> · דף נחיתה. תיאור קצר של העסק ושל מה שנבנה עבורו. <span class="more">לצפייה באתר ←</span></p>
+          <a class="project reveal" style="--d:2" href="#" aria-label="פרויקט 3 – בקרוב">
+            <div class="thumb" aria-hidden="true"><span class="thumb-label">צילום מסך בקרוב</span></div>
+            <div class="project-body">
+              <span class="tag">דף נחיתה</span>
+              <h3>שם הפרויקט</h3>
+              <p>תיאור קצר של העסק ושל מה שנבנה עבורו.</p>
+              <span class="project-link">לצפייה באתר <span aria-hidden="true">←</span></span>
+            </div>
           </a>
         </div>
       </div>
     </section>
 
-    <!-- 5. Process: guide -->
-    <section class="section" id="process">
+    <!-- 5. Process -->
+    <section class="section section-tint" id="process">
       <div class="container">
-        <header class="sec-head reveal">
-          <p class="sec-meta"><span class="sec-page">עמ' 5</span><span class="sec-rubric">המדריך</span></p>
-          <h2>איך זה עובד, בשלושה שלבים</h2>
-          <p class="sec-sub">תהליך ברור, בלי ז'רגון טכני. את כל הצד הטכני אני לוקח עליי.</p>
+        <header class="section-head reveal">
+          <p class="eyebrow">איך זה עובד</p>
+          <h2>שלושה שלבים, ואתה באוויר</h2>
+          <p class="section-sub">תהליך ברור, בלי ז'רגון טכני. את כל הצד הטכני אני לוקח עליי.</p>
         </header>
-        <ol class="guide">
-          <li class="reveal" style="--d:0">
-            <span class="g-num" aria-hidden="true">א.</span>
-            <h3>שיחת היכרות</h3>
-            <p>מדברים על העסק, על הלקוחות ועל המטרות. יוצאים עם תוכנית ברורה ומחיר סגור.</p>
+        <ol class="steps" id="steps">
+          <li class="step">
+            <span class="step-num">1</span>
+            <div>
+              <h3>שיחת היכרות</h3>
+              <p>מדברים על העסק, על הלקוחות ועל המטרות. יוצאים עם תוכנית ברורה ומחיר סגור.</p>
+            </div>
           </li>
-          <li class="reveal" style="--d:1">
-            <span class="g-num" aria-hidden="true">ב.</span>
-            <h3>עיצוב ובנייה</h3>
-            <p>אני מעצב ובונה את האתר, ואתה רואה את ההתקדמות ומעיר בדרך, עד שזה בדיוק מה שרצית.</p>
+          <li class="step">
+            <span class="step-num">2</span>
+            <div>
+              <h3>עיצוב ובנייה</h3>
+              <p>אני מעצב ובונה את האתר, ואתה רואה את ההתקדמות ומעיר בדרך, עד שזה בדיוק מה שרצית.</p>
+            </div>
           </li>
-          <li class="reveal" style="--d:2">
-            <span class="g-num" aria-hidden="true">ג.</span>
-            <h3>עלייה לאוויר</h3>
-            <p>מחברים דומיין, בודקים שהכל עובד בכל מכשיר, והאתר מתחיל להביא לך לקוחות.</p>
+          <li class="step">
+            <span class="step-num">3</span>
+            <div>
+              <h3>עלייה לאוויר</h3>
+              <p>מחברים דומיין, בודקים שהכל עובד בכל מכשיר, והאתר מתחיל להביא לך לקוחות.</p>
+            </div>
           </li>
         </ol>
       </div>
     </section>
 
-    <!-- 6. Launch offer: classified ad -->
+    <!-- 6. Launch offer -->
     <section class="section" id="offer">
       <div class="container">
-        <header class="sec-head reveal">
-          <p class="sec-meta"><span class="sec-page">עמ' 6</span><span class="sec-rubric">מודעות</span></p>
-        </header>
-        <div class="ad reveal">
-          <p class="ad-label">✶ מבצע השקה ✶</p>
-          <p class="ad-big">20%</p>
-          <h2 class="ad-head">הנחה ל-5 הלקוחות הראשונים</h2>
-          <p class="ad-text">אני פותח את הפעילות ורוצה להתחיל עם לקוחות מרוצים. חמשת העסקים הראשונים שיסגרו איתי יקבלו 20% הנחה על כל פרויקט.</p>
-          <a class="btn btn-ink btn-lg" data-wa="היי יהודה, ראיתי את מבצע ההשקה (20% הנחה) ואשמח לשמוע פרטים" href="https://wa.me/972506731792" target="_blank" rel="noopener">אני רוצה את ההנחה</a>
-          <p class="ad-small">* תקף לחמשת העסקים הראשונים שיסגרו פרויקט.</p>
+        <div class="offer reveal">
+          <div class="offer-copy">
+            <p class="eyebrow eyebrow-lime">מבצע השקה</p>
+            <h2><span class="big">20%</span> הנחה ל-5 הלקוחות הראשונים</h2>
+            <p>אני פותח את הפעילות ורוצה להתחיל עם לקוחות מרוצים. חמשת העסקים הראשונים שיסגרו איתי יקבלו 20% הנחה על כל פרויקט.</p>
+            <a class="btn btn-lime btn-lg" data-wa="היי יהודה, ראיתי את מבצע ההשקה (20% הנחה) ואשמח לשמוע פרטים" href="https://wa.me/972506731792" target="_blank" rel="noopener">אני רוצה את ההנחה</a>
+          </div>
+          <!-- Update data-taken when a launch spot is taken (0 to 5) -->
+          <div class="slots" data-total="5" data-taken="0">
+            <p class="slots-title">מקומות במבצע</p>
+            <ul class="slots-list" aria-hidden="true"></ul>
+            <p class="slots-status" aria-live="polite">5 מקומות פנויים</p>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- 7. Contact: letters to the editor -->
-    <section class="section" id="contact">
-      <div class="container">
-        <header class="sec-head reveal">
-          <p class="sec-meta"><span class="sec-page">עמ' 7</span><span class="sec-rubric">מכתבים למערכת</span></p>
+    <!-- 7. Contact -->
+    <section class="section section-tint" id="contact">
+      <div class="container contact-inner">
+        <div class="contact-copy reveal">
+          <p class="eyebrow">צור קשר</p>
           <h2>בוא נבנה לעסק שלך אתר שעובד</h2>
-        </header>
-        <div class="letters">
-          <div class="letters-copy reveal">
-            <p class="lede-sm">השאר שם וטלפון, והמערכת (כלומר, אני) תחזור אליך בהקדם. או שפשוט תשלח הודעה בוואטסאפ.</p>
-            <ul class="contact-list">
-              <li><span>טלפון</span><a href="tel:+972506731792" dir="ltr">050-673-1792</a></li>
-              <li><span>וואטסאפ</span><a data-wa="היי יהודה, אשמח לשמוע פרטים על בניית אתר" href="https://wa.me/972506731792" target="_blank" rel="noopener">שליחת הודעה</a></li>
-            </ul>
-          </div>
-
-          <form class="contact-form reveal" style="--d:1" id="contact-form" novalidate>
-            <p class="form-title">טופס פנייה למערכת</p>
-            <div class="field">
-              <label for="name">שם מלא</label>
-              <input id="name" name="name" type="text" autocomplete="name" required placeholder="איך קוראים לך?">
-              <span class="field-error" aria-live="polite"></span>
-            </div>
-            <div class="field">
-              <label for="phone">טלפון</label>
-              <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" dir="ltr" required placeholder="050-0000000">
-              <span class="field-error" aria-live="polite"></span>
-            </div>
-            <!-- honeypot against spam bots -->
-            <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
-            <button class="btn btn-ink btn-lg btn-block" type="submit">שלח ואחזור אליך בהקדם</button>
-            <p class="form-status" role="status" aria-live="polite"></p>
-          </form>
+          <p class="section-sub">השאר שם וטלפון ואחזור אליך בהקדם, או שלח לי הודעה ישירה בוואטסאפ.</p>
+          <ul class="contact-list">
+            <li><a href="tel:+972506731792" dir="ltr">050-673-1792</a></li>
+            <li><a data-wa="היי יהודה, אשמח לשמוע פרטים על בניית אתר" href="https://wa.me/972506731792" target="_blank" rel="noopener">שליחת הודעה בוואטסאפ</a></li>
+          </ul>
         </div>
+
+        <form class="contact-form reveal" style="--d:1" id="contact-form" novalidate>
+          <div class="field">
+            <label for="name">שם מלא</label>
+            <input id="name" name="name" type="text" autocomplete="name" required placeholder="איך קוראים לך?">
+            <span class="field-error" aria-live="polite"></span>
+          </div>
+          <div class="field">
+            <label for="phone">טלפון</label>
+            <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" dir="ltr" required placeholder="050-0000000">
+            <span class="field-error" aria-live="polite"></span>
+          </div>
+          <!-- honeypot against spam bots -->
+          <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
+          <button class="btn btn-primary btn-lg btn-block" type="submit">שלח ואחזור אליך בהקדם</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
       </div>
     </section>
   </main>
 
-  <!-- 8. Footer: colophon -->
+  <!-- 8. Footer -->
   <footer class="site-footer">
-    <div class="container">
-      <p class="colo-title">יהודה דייויס</p>
-      <ul class="colo-list">
-        <li>עורך, מעצב ומפתח: <strong>יהודה דייויס</strong></li>
+    <div class="container footer-inner">
+      <div>
+        <a href="#top" class="logo logo-light">
+          <span class="logo-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span>יהודה דייויס</span>
+        </a>
+        <p class="footer-tag">בניית אתרים ודפי נחיתה לעסקים קטנים ועצמאים</p>
+      </div>
+      <ul class="footer-contact">
         <li>טלפון: <a href="tel:+972506731792" dir="ltr">050-673-1792</a></li>
         <li>וואטסאפ: <a data-wa="היי יהודה, הגעתי מהאתר שלך" href="https://wa.me/972506731792" target="_blank" rel="noopener">שליחת הודעה</a></li>
       </ul>
-      <p class="colo-small">© <span id="year">2026</span> כל הזכויות שמורות · הודפס באינטרנט, בלי לבזבז אף דף נייר.</p>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="year">2026</span> יהודה דייויס. כל הזכויות שמורות.</p>
     </div>
   </footer>
 
