@@ -5,12 +5,12 @@
    ========================================================== */
 
 :root {
-  --bg: #F7F8FC;
+  --bg: #ECEEF5;
   --surface: #FFFFFF;
   --tint: #EEF1FF;
   --ink: #0F1534;
   --muted: #5A6180;
-  --line: #E3E7F3;
+  --line: #DCE1EE;
   --brand: #3D5AFE;
   --brand-2: #6F86FF;
   --brand-ink: #2A40D8;
@@ -83,7 +83,7 @@ p { margin: 0 0 1em; }
 .site-header {
   position: sticky; top: 0; z-index: 50;
   height: var(--header-h);
-  background: rgb(247 248 252 / .82);
+  background: rgb(236 238 245 / .85);
   backdrop-filter: saturate(180%) blur(12px);
   -webkit-backdrop-filter: saturate(180%) blur(12px);
   border-bottom: 1px solid transparent;
@@ -304,7 +304,7 @@ p { margin: 0 0 1em; }
 
 /* ---------- Sections ---------- */
 .section { padding: 76px 0; }
-.section-tint { background: linear-gradient(180deg, var(--tint), #F9FAFE); }
+.section-tint { background: linear-gradient(180deg, #E1E6FA, #E8EBF5); }
 .section-head { text-align: center; max-width: 640px; margin: 0 auto 40px; }
 .section-head h2 { font-size: clamp(1.8rem, 6.5vw, 2.7rem); font-weight: 900; }
 .section-sub { color: var(--muted); font-size: 1.08rem; margin: 0; }
