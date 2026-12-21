@@ -25,7 +25,7 @@ python -m http.server 8000
 
 ## מה לעדכן
 
-- **כתובת האתר:** כרגע `https://yehuda-d.github.io/`. אם תחבר דומיין משלך, מחליפים אותה ב-`index.html` (canonical, og:url, og:image ו-JSON-LD).
+- **כתובת האתר:** `https://yehudadavis.com/` (הדומיין רשום ב-Cloudflare, וקובץ `CNAME` מחבר אותו ל-GitHub Pages). אם הכתובת משתנה, מעדכנים אותה ב-`CNAME` וב-`index.html` (canonical, og:url, og:image ו-JSON-LD).
 - **תיק עבודות:** כל פרויקט הוא כרטיס `<a class="project">` ב-`index.html`. כדי להוסיף פרויקט, מעתיקים כרטיס קיים
   ומחליפים את הקישור, הכותרת, התיאור ואת צילום המסך ב-`images/`. כדאי צילום מסך ארוך של האתר (רוחב 720 פיקסלים, בפורמט WebP),
   כי במעבר עכבר התמונה "גוללת" לאורך האתר.
