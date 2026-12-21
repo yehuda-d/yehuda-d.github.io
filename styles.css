@@ -421,6 +421,34 @@ p { margin: 0 0 1em; }
   background: var(--ink); color: #fff;
   font-size: .8rem; font-weight: 700;
 }
+/* Real project: screenshot in a mini browser window, scrolls through the site on hover */
+.thumb-shot::before { content: none; }
+.shot {
+  position: absolute; inset: 9% 8% 0;
+  display: flex; flex-direction: column;
+  border-radius: 10px 10px 0 0;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: var(--shadow);
+  transition: transform .4s var(--ease);
+}
+.shot-bar {
+  flex: none; display: flex; align-items: center; gap: 5px;
+  height: 22px; padding: 0 10px;
+  background: #F1F3FA;
+  direction: ltr;
+}
+.shot-bar i { width: 7px; height: 7px; border-radius: 50%; background: #D3D9EA; }
+.shot-bar span { margin-left: 8px; font-size: .68rem; font-weight: 600; color: var(--muted); }
+.shot img {
+  flex: 1; min-height: 0; width: 100%;
+  object-fit: cover; object-position: 50% 0;
+  transition: object-position 3.2s ease-in-out;
+}
+.project:hover .shot { transform: translateY(-6px); }
+.project:hover .shot img,
+.project:focus-visible .shot img { object-position: 50% 100%; }
+.project-next { border-style: dashed; border-color: #C7CFEC; box-shadow: none; }
 .project-body { padding: 22px 22px 24px; display: flex; flex-direction: column; flex: 1; }
 .project-body h3 { font-size: 1.2rem; margin-top: 10px; }
 .project-body p { color: var(--muted); }

@@ -116,6 +116,25 @@
     items.forEach(function (el) { el.classList.add('is-visible'); });
   }
 
+  // ===== Wake sleeping portfolio servers =====
+  // Free hosts (like Render) put a site to sleep when idle. Once the portfolio
+  // comes into view, send it one quiet request so it is awake by the time
+  // the visitor clicks.
+  var sleepers = document.querySelectorAll('[data-wake]');
+  // The response is not needed: the request alone wakes the server. If the other
+  // site sends a same-origin resource policy, the browser logs a blocked-response
+  // line in the console; that is expected and harmless.
+  if (sleepers.length && 'IntersectionObserver' in window && window.fetch) {
+    var wakeIo = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        fetch(entry.target.getAttribute('data-wake'), { mode: 'no-cors', cache: 'no-store' }).catch(function () {});
+        wakeIo.unobserve(entry.target);
+      });
+    }, { rootMargin: '600px 0px' });
+    sleepers.forEach(function (el) { wakeIo.observe(el); });
+  }
+
   // ===== Year in footer =====
   var year = document.getElementById('year');
   if (year) year.textContent = new Date().getFullYear();
