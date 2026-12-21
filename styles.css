@@ -5,12 +5,12 @@
    ========================================================== */
 
 :root {
-  --bg: #ECEEF5;
+  --bg: #DFE3EE;
   --surface: #FFFFFF;
   --tint: #EEF1FF;
   --ink: #0F1534;
   --muted: #5A6180;
-  --line: #DCE1EE;
+  --line: #CDD3E4;
   --brand: #3D5AFE;
   --brand-2: #6F86FF;
   --brand-ink: #2A40D8;
@@ -83,7 +83,7 @@ p { margin: 0 0 1em; }
 .site-header {
   position: sticky; top: 0; z-index: 50;
   height: var(--header-h);
-  background: rgb(236 238 245 / .85);
+  background: rgb(223 227 238 / .85);
   backdrop-filter: saturate(180%) blur(12px);
   -webkit-backdrop-filter: saturate(180%) blur(12px);
   border-bottom: 1px solid transparent;
@@ -137,7 +137,7 @@ p { margin: 0 0 1em; }
   content: ""; position: absolute; inset: 0; z-index: -1;
   background:
     radial-gradient(520px 360px at 15% 30%, rgb(61 90 254 / .12), transparent 70%),
-    radial-gradient(circle, #CFD6F2 1px, transparent 1.3px) 0 0 / 22px 22px;
+    radial-gradient(circle, #BCC5E4 1px, transparent 1.3px) 0 0 / 22px 22px;
   -webkit-mask-image: linear-gradient(#000 60%, transparent);
           mask-image: linear-gradient(#000 60%, transparent);
 }
@@ -304,7 +304,7 @@ p { margin: 0 0 1em; }
 
 /* ---------- Sections ---------- */
 .section { padding: 76px 0; }
-.section-tint { background: linear-gradient(180deg, #E1E6FA, #E8EBF5); }
+.section-tint { background: linear-gradient(180deg, #D0D8F6, #DAE0EF); }
 .section-head { text-align: center; max-width: 640px; margin: 0 auto 40px; }
 .section-head h2 { font-size: clamp(1.8rem, 6.5vw, 2.7rem); font-weight: 900; }
 .section-sub { color: var(--muted); font-size: 1.08rem; margin: 0; }
