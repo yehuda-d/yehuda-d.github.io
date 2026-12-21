@@ -100,25 +100,6 @@
   window.addEventListener('resize', onScroll);
   onScroll();
 
-  // ===== Launch offer: open spots =====
-  var slots = document.querySelector('.slots');
-  if (slots) {
-    var total = parseInt(slots.getAttribute('data-total'), 10) || 5;
-    var taken = Math.max(0, Math.min(total, parseInt(slots.getAttribute('data-taken'), 10) || 0));
-    var list = slots.querySelector('.slots-list');
-    for (var i = 0; i < total; i++) {
-      var li = document.createElement('li');
-      if (i < taken) { li.className = 'taken'; li.textContent = '✓'; }
-      else li.textContent = i + 1;
-      list.appendChild(li);
-    }
-    var left = total - taken;
-    slots.querySelector('.slots-status').textContent =
-      left === 0 ? 'כל המקומות נתפסו' :
-      taken === 0 ? 'כל ' + total + ' המקומות עדיין פנויים' :
-      'נשארו ' + left + ' מתוך ' + total + ' מקומות';
-  }
-
   // ===== Scroll reveal animations =====
   var items = document.querySelectorAll('.reveal');
   if ('IntersectionObserver' in window) {
